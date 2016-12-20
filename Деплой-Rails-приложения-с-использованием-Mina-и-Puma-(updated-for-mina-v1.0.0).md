@@ -25,7 +25,7 @@ bundle
 mina init
 ```
 
-В версии Mina 1.0.0 базовый конфиг можно найти по [ссылке](https://github.com/mystand/mystand-wiki/blob/master/ru/rails/deploy/mina/deploy-default.rb). Полный конфиг с использованием puma [тут](https://gist.github.com/lnikell/1fdf4cb97b3a2cabc3e6438106159cea).  
+В версии Mina 1.0.0 базовый конфиг можно найти по [ссылке](https://gist.github.com/lnikell/045b17b4105c66a1478895fc13b68df4). Полный конфиг с использованием puma [тут](https://gist.github.com/lnikell/1fdf4cb97b3a2cabc3e6438106159cea).  
 
 ### Подробное описание строчек в конфиге mina.
 ```ruby
