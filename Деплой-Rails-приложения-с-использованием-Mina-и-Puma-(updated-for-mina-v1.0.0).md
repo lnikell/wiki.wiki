@@ -118,7 +118,7 @@ activate_control_app 'unix:///{path_to_your_directory}/shared/tmp/sockets/pumact
 Обязательно указываем activate_control_app, иначе не будет работать puma:stop и соотвественно puma:restart
 
 ### Создаем shared files с конфигурацией
-Заполняем конфики в database.yml, secrets.yml в shared папке
+Заполняем конфиги в database.yml, secrets.yml в shared папке
 
 ### Настройка nginx
 Создаем файл с названием нашего проекта в /etc/nginx/sites-available/{project_name}. #TODO добавить в конфиг gzip и убрать sites-available
