@@ -66,7 +66,7 @@ task :environment do
   invoke :'rvm:use', 'ruby-2.3.0@default'
 end
 ```
-Прописываем версию ruby которая будет использоваться rvm.
+Прописываем версию ruby которая будет использоваться rvm. Если RVM установлено глобально, то вам необходимо задать путь до rvm с помощью строчки ``set :rvm_use_path, '/usr/local/rvm/scripts/rvm'``. Посмотреть местоположение rvm можно командой ``rvm info`` 
 
 ```ruby
 task :setup do
