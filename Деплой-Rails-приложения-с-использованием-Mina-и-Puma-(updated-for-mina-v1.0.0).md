@@ -16,7 +16,7 @@ gem 'mina', require: false
 gem 'mina-puma', require: false,  github: 'untitledkingdom/mina-puma'
 ```
 
-А также ``gem 'puma'`` в глобальную секцию
+А также ``gem 'puma'`` в глобальную секцию, если вы используйте Rails меньше 5й версии.
 
 Затем выполняем установку гемов и инициализацию базового конфига mina ``config/deploy.rb``.
 
