@@ -186,6 +186,7 @@ That's all. Now you ready to deploy your application, so run ``mina deploy`` if 
 
 ### Troubleshooting
 If you have problems on git clone, check that you exported ssh pub key to your repository and try to clone repository directly from the server.
+
 Use mina puma:start on first launch instead of phased_restart.
 
 ### Useful links:
