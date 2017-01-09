@@ -1,7 +1,7 @@
 ### What's Mina?
 Mina is the tool for deploy like Capistrano. The big advantage of using Mina is speed. Mina works really fast because it's a deploy Bash script generator. It generates an entire procedure as a Bash script and runs it remotely in the server.Also, it supports smart command execution, so if you did not change assets(CSS, JS, images) it will not execute assets precompile and same for migrations.
 
-- Github
+- [Github](https://github.com/mina-deploy/mina)
 - Mina vs. Capistrano
 
 ### Setup Mina
