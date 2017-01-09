@@ -105,14 +105,19 @@ end
 ```ruby
 environment "production"
 
-bind  "unix:///{path_to_your_directory}/shared/tmp/sockets/puma.sock"
-pidfile "{path_to_your_directory}/shared/tmp/pids/puma.pid"
-state_path "{path_to_your_directory}/shared/tmp/sockets/puma.state"
+bind  "unix:///{path_to_your_app}/shared/tmp/sockets/puma.sock"
+pidfile "/{path_to_your_app}/shared/tmp/pids/puma.pid"
+state_path "/{path_to_your_app}/shared/tmp/sockets/puma.state"
+directory "/{path_to_your_app}/current"
 
 workers 2
+threads 1,2
+
 daemonize true
 
-activate_control_app 'unix:///{path_to_your_directory}/shared/tmp/sockets/pumactl.sock'
+activate_control_app 'unix:///{path_to_your_app}/shared/tmp/sockets/pumactl.sock'
+
+prune_bundler
 
 ```
 Обязательно указываем activate_control_app, иначе не будет работать puma:stop и соотвественно puma:restart
