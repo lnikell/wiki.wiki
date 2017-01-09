@@ -54,7 +54,7 @@ set :shared_dirs, fetch(:shared_dirs, []).push('log', 'tmp/pids', 'tmp/sockets',
 set :shared_files, fetch(:shared_files, []).push('config/database.yml', 'config/secrets.yml', 'config/puma.rb')
 ```
 
-Fill the name of files and directories which will be symlinks to the shared directory. All folders will be created automatically on mina setup. Don't forget to add path to the uploads folder if you are using dragonfly or carrierwave otherwise you will lose your uploads on each deploy.
+Fill the name of files and directories which will be symlinks to the shared directory. All folders will be created automatically ``on mina setup``. Don't forget to add path to the uploads folder if you are using dragonfly or carrierwave otherwise you will lose your uploads on each deploy.
 
 ```ruby
 set :user, 'username' 
