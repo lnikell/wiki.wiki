@@ -2,9 +2,9 @@
 We trying to use [Google Fonts](https://www.google.com/fonts) during our design and development process. It's simplest way to add to your site fonts and it's a guarantee of quality and compatibility. When we need to use custom fonts our choice is [https://www.fontsquirrel.com/tools/webfont-generator](https://www.fontsquirrel.com/). So here is some guide of how to use these tools.
 
 ### Content
-[Add one or few fonts with Google Fonts]()
+[How to add one or few fonts with Google Fonts]()
 
-[Use Google Fonts locally]()
+[How to use Google Fonts locally]()
 
 
 ### Add one or few fonts with Google Fonts
@@ -51,3 +51,8 @@ To use these fonts at Ruby on Rails application copy these files from archieve t
 }
 ```
 
+### How to use custom fonts
+Sometimes you need to use custom fonts which not present at Google Fonts. For this cases we preffered to use [Font Squirrel](https://www.fontsquirrel.com/tools/webfont-generator). It's very popular and user friendly web-service for converting fonts for web usage. You can find a lot of settings for convertation in expert mode. But pay attention when you use services like that you will not get 100% the same quality as original web font.
+![image](https://cloud.githubusercontent.com/assets/2697570/21801540/dab617ae-d743-11e6-80d1-711a2456ba08.png)
+
+### How to make web-fonts look similiar on all platforms
