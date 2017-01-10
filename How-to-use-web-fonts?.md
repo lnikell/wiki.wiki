@@ -59,3 +59,11 @@ Sometimes you need to use custom fonts which not present at Google Fonts. For th
 
 Probably someone of you already mentioned that fonts rendering on macOS, Linux and Windows are different. On macOS and Linux fonts looks bolder.
 
+*Windows*
+![image](https://cloud.githubusercontent.com/assets/2697570/21802234/a8e049c2-d746-11e6-9f05-15fd5d52740a.png)
+
+*Mac without hack*
+![image](https://cloud.githubusercontent.com/assets/2697570/21802138/71cb42ca-d746-11e6-91f2-a6727745c440.png)
+
+*Mac with hack*
+![image](https://cloud.githubusercontent.com/assets/2697570/21802128/617d89aa-d746-11e6-86e1-fca43ec1f591.png)
