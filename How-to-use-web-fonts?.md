@@ -55,4 +55,7 @@ To use these fonts at Ruby on Rails application copy these files from archieve t
 Sometimes you need to use custom fonts which not present at Google Fonts. For this cases we preffered to use [Font Squirrel](https://www.fontsquirrel.com/tools/webfont-generator). It's very popular and user friendly web-service for converting fonts for web usage. You can find a lot of settings for convertation in expert mode. But pay attention when you use services like that you will not get 100% the same quality as original web font.
 ![image](https://cloud.githubusercontent.com/assets/2697570/21801540/dab617ae-d743-11e6-80d1-711a2456ba08.png)
 
-### How to make web-fonts look similiar on all platforms
+### How to make web-fonts look similar on all platforms
+
+Probably someone of you already mentioned that fonts rendering on macOS, Linux and Windows are different. On macOS and Linux fonts looks bolder.
+
