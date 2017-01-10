@@ -6,9 +6,13 @@ We trying to use [Google Fonts](https://www.google.com/fonts) during our design 
 
 [How to use Google Fonts locally]()
 
+[How to use custom fonts]()
 
-### Add one or few fonts with Google Fonts
+[How to make web-fonts look similar on all platforms]()
+
+### How to add one or few fonts with Google Fonts
 Go to [Google Fonts](https://fonts.google.com).
+
 ![image](http://g.recordit.co/DWOFRmiDMU.gif)
 
 1. Find and add fonts
@@ -23,7 +27,7 @@ Go to [Google Fonts](https://fonts.google.com).
 
 Double check with designer if you found more than 2 custom fonts with more than 3 different styles, because it will affect on page load speed.
 
-### Use Google Fonts locally
+### How to use Google Fonts locally
 
 We are using  [https://google-webfonts-helper.herokuapp.com](https://google-webfonts-helper.herokuapp.com/fonts) tor downloading prepared fonts based on Google fonts database.
 
@@ -52,7 +56,9 @@ To use these fonts at Ruby on Rails application copy these files from archieve t
 ```
 
 ### How to use custom fonts
+
 Sometimes you need to use custom fonts which not present at Google Fonts. For this cases we preffered to use [Font Squirrel](https://www.fontsquirrel.com/tools/webfont-generator). It's very popular and user friendly web-service for converting fonts for web usage. You can find a lot of settings for convertation in expert mode. But pay attention when you use services like that you will not get 100% the same quality as original web font.
+
 ![image](https://cloud.githubusercontent.com/assets/2697570/21801540/dab617ae-d743-11e6-80d1-711a2456ba08.png)
 
 ### How to make web-fonts look similar on all platforms
@@ -67,3 +73,13 @@ Probably someone of you already mentioned that fonts rendering on macOS, Linux a
 
 *Mac with hack*
 ![image](https://cloud.githubusercontent.com/assets/2697570/21802128/617d89aa-d746-11e6-86e1-fca43ec1f591.png)
+
+So to prevent this problem and make fonts looks very similar on all platforms I suggest you to use [font-smoothing](https://developer.mozilla.org/en-US/docs/Web/CSS/font-smooth): antialiased. The font-smooth CSS property controls the application of anti-aliasing when fonts are rendered. 
+Antialiased - smooth the font on the level of the pixel, as opposed to the subpixel. Switching from subpixel rendering to antialiasing for light text on dark backgrounds makes it look lighter.
+
+```css
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+```
