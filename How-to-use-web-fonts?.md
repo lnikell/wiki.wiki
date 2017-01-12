@@ -1,44 +1,45 @@
 ### Introduction
-We trying to use [Google Fonts](https://www.google.com/fonts) during our design and development process. It's simplest way to add to your site fonts and it's a guarantee of quality and compatibility. When we need to use custom fonts our choice is [https://www.fontsquirrel.com/tools/webfont-generator](https://www.fontsquirrel.com/). So here is some guide of how to use these tools.
+We often use Google Fonts during our design and development process. It’s the simplest way to add fonts to a website, and Google’s selection is excellent in terms of both quality and compatibility. When we need to use custom fonts, our choice is Font Squirrel.
+Here, we’ve compiled a short guide to get you started with these tools.
 
 ### Content
-[How to add one or few fonts with Google Fonts]()
+How to add one or few fonts with Google Fonts?
 
-[How to use Google Fonts locally]()
+How to use Google Fonts locally?
 
-[How to use custom fonts]()
+How to use custom fonts?
 
-[How to make web-fonts look similar on all platforms]()
+How to keep web fonts consistent across all platforms?
 
 ### How to add one or few fonts with Google Fonts
-Go to [Google Fonts](https://fonts.google.com).
+Go to Google Fonts.
 
-![image](http://g.recordit.co/DWOFRmiDMU.gif)
+![image](https://cdn-images-1.medium.com/max/800/1*jGxxzHct46S8H3NLXVqIeg.gif)
 
-1. Find and add fonts
+1. Find and add fonts.
 
-2. Choose only necessary font-styles and settings(Light, Regular, Bold). Don't use Cyrillic extended, because for most of cases simple Cyrillic version will be enough. Extended versions support symbols of rare alphabetes which contain 	out-of-date and church letters. Some of them are still being used by settlements from Far East and Syberia.
+2. Select only the styles and settings that are absolutely necessary (Light, Regular, Bold). Don’t use Cyrillic extended; in most cases, simple Cyrillic will suffice. Extended versions use symbols from rare alphabets that contain out-of-date and church letters. (Some of them are still being used by settlements in Siberia.)
 
-3. Copy and paste link to the fonts in  your project
+3. Copy and paste a link to the fonts you’re using in your project.
 
 ```
 <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700|Roboto:400,700" rel="stylesheet">
 ```
 
-Double check with designer if you found more than 2 custom fonts with more than 3 different styles, because it will affect on page load speed.
+Double check with your designer if you find more than two custom fonts with more than three different styles. This will adversely affect page load speed.
 
 ### How to use Google Fonts locally
 
-We are using  [https://google-webfonts-helper.herokuapp.com](https://google-webfonts-helper.herokuapp.com/fonts) tor downloading prepared fonts based on Google fonts database.
+We use https://google-webfonts-helper.herokuapp.com for downloading prepared fonts from the Google Fonts database.
 
-![image](http://g.recordit.co/tsyrGtIJ9s.gif)
+![image](https://cdn-images-1.medium.com/max/800/1*B3tn42-tDdxqCQzccrBqdw.gif)
 
-1. Find font
-2. Choose styles
-3. Copy CSS
-4. Download kit
+1. Find font.
+2. Choose styles.
+3. Copy CSS.
+4. Download kit.
 
-To use these fonts at Ruby on Rails application copy these files from archieve to assets/fonts directory and also create additional file `fonts.css.scss` in `assets/stylesheets/application` and paste here css from 3rd step. Last thing is to replace path to the fonts to work with asset helper. 
+To use fonts on the Ruby on Rails application, copy these files from the archive to the assets/fonts directory. Create an additional file, fonts.css.scss, in assets/stylesheets/application. Then, paste the CSS from the third step here. The last thing to do is replace the path to the fonts to work with asset helper.
 
 ```css
 @font-face {
@@ -57,25 +58,17 @@ To use these fonts at Ruby on Rails application copy these files from archieve t
 
 ### How to use custom fonts
 
-Sometimes you need to use custom fonts which not present at Google Fonts. For this cases we preffered to use [Font Squirrel](https://www.fontsquirrel.com/tools/webfont-generator). It's very popular and user friendly web-service for converting fonts for web usage. You can find a lot of settings for convertation in expert mode. But pay attention when you use services like that you will not get 100% the same quality as original web font.
+Sometimes, you’ll need to use custom fonts that are not available from Google Fonts. For this, we like to use Font Squirrel. It’s a very user-friendly service for converting fonts for web usage, and you’ll find a lot of conversion settings in expert mode. Keep in mind, however, that you will not get exactly the same quality as you would with an original web font.
 
-![image](https://cloud.githubusercontent.com/assets/2697570/21801540/dab617ae-d743-11e6-80d1-711a2456ba08.png)
+![image](https://cdn-images-1.medium.com/max/800/1*ofqU2BrZhQrRtP3uL_ZuLw.jpeg)
 
-### How to make web-fonts look similar on all platforms
+### How to keep web fonts consistent across all platforms
 
-Probably someone of you already mentioned that fonts rendering on macOS, Linux and Windows are different. On macOS and Linux fonts looks bolder.
+Some of you will have already noticed that fonts rendered on macOS, Linux, and Windows all look slightly different. On macOS and Linux, fonts look bolder.
 
-*Windows*
-![image](https://cloud.githubusercontent.com/assets/2697570/21802234/a8e049c2-d746-11e6-9f05-15fd5d52740a.png)
+![image](https://cdn-images-1.medium.com/max/800/1*qug-MoeXH4ddFdCK6WTmcQ.png)
 
-*Mac without hack*
-![image](https://cloud.githubusercontent.com/assets/2697570/21802138/71cb42ca-d746-11e6-91f2-a6727745c440.png)
-
-*Mac with hack*
-![image](https://cloud.githubusercontent.com/assets/2697570/21802128/617d89aa-d746-11e6-86e1-fca43ec1f591.png)
-
-So to prevent this problem and make fonts looks very similar on all platforms I suggest you to use [font-smoothing](https://developer.mozilla.org/en-US/docs/Web/CSS/font-smooth): antialiased. The font-smooth CSS property controls the application of anti-aliasing when fonts are rendered. 
-Antialiased - smooth the font on the level of the pixel, as opposed to the subpixel. Switching from subpixel rendering to antialiasing for light text on dark backgrounds makes it look lighter.
+To prevent this problem and make fonts consistent on all platforms, I suggest that you use font-smoothing: antialiased. The font-smooth CSS property controls the application of anti-aliasing when fonts are rendered. Antialiasing smooths fonts at the pixel level, as opposed to on the subpixel. Switching from subpixel rendering to antialiasing for light text on dark backgrounds makes fonts look lighter.
 
 ```css
 body {
